@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Register Student</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Student Registration</h2>
+
+    <form action="RegisterServlet" method="post">
+        <input type="number" name="id" placeholder="Enter ID" required>
+
+        <input type="text" name="fullname" placeholder="Full Name" required>
+
+        <input type="text" name="fathername" placeholder="Father Name">
+
+        <input type="text" name="mothername" placeholder="Mother Name">
+
+        <input type="number" name="age" placeholder="Age">
+
+        <div class="gender">
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"required> Female
+            <input type="radio" name="gender" value="Other"required> Other
+           
+        </div>
+
+        <input type="email" name="email" placeholder="Email">
+
+        <input type="text" name="phone" placeholder="Phone Number">
+
+        <button type="submit">Register</button>
+    </form>
+
+    <a href="index.html">Back to Dashboard</a>
+</div>
+
+</body>
+</html>
+

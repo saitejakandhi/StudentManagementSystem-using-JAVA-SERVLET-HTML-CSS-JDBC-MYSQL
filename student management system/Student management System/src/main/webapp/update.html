@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Update Student</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Update Student</h2>
+
+    <form action="UpdateStudentServlet" method="post">
+        <input type="number" name="id" placeholder="Enter ID" required>
+        <input type="text" name="fullname" placeholder="New Full Name">
+        <input type="number" name="age" placeholder="New Age">
+        <input type="email" name="email" placeholder="New Email">
+
+        <button type="submit">Update</button>
+    </form>
+
+    <a href="index.html">Back to Dashboard</a>
+</div>
+
+</body>
+</html>
